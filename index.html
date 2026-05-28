@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ใบความรู้ที่ 1: ระบบกระดูกและข้อต่อกับการเคลื่อนไหวกีฬา</title>
+    <style>
+        /* Google Fonts - สไตล์โมเดิร์น อ่านง่าย */
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #0284c7;
+            --accent-color: #f59e0b;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --text-light: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 40px;
+        }
+
+        /* Header Banner */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: #cbd5e1;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Cards */
+        .section-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .section-card h2 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Grid layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 1.6rem;
+            }
+        }
+
+        /* Sub-cards */
+        .sub-card {
+            background-color: #f8fafc;
+            border-radius: 8px;
+            padding: 20px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .sub-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .badge {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-left: 5px;
+        }
+
+        .badge-accent {
+            background-color: var(--accent-color);
+        }
+
+        /* List Styling */
+        ul {
+            list-style-type: none;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        /* Highlight Text */
+        .highlight {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .sport-tag {
+            background-color: #fef3c7;
+            color: #d97706;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="meta-info">รายวิชา: วิทยาศาสตร์กีฬา 3 (ว30239) | ระดับชั้น: มัธยมศึกษาตอนปลาย</div>
+        <h1>ใบความรู้ที่ 1: ระบบกระดูกและข้อต่อกับการเคลื่อนไหวกีฬา</h1>
+        <p>กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</p>
+    </header>
+
+    <div class="container">
+
+        <section class="section-card">
+            <h2>🦴 1. ระบบกระดูก (Skeletal System)</h2>
+            <p style="margin-bottom: 20px;">กระดูกของมนุษย์ผู้ใหญ่มีทั้งหมด <span class="highlight">206 ชิ้น</span> แบ่งออกเป็น 2 กลุ่มหลักตามแกนของร่างกาย เพื่อทำหน้าที่ค้ำจุนและปกป้องร่างกาย:</p>
+            
+            <div class="grid-2">
+                <div class="sub-card">
+                    <h3>กระดูกแกน <span class="badge">80 ชิ้น</span></h3>
+                    <p class="meta-info" style="color: var(--text-color); font-weight: bold;">(Axial Skeleton)</p>
+                    <p><strong>หน้าที่:</strong> ปกป้องอวัยวะภายในและเป็นแกนตั้งตรงของร่างกาย</p>
+                    <p style="margin-top: 10px;"><strong>ตัวอย่างเช่น:</strong> กะโหลกศีรษะ, กระดูกสันหลัง, กระดูกอก และกระดูกซี่โครง</p>
+                </div>
+                <div class="sub-card">
+                    <h3>กระดูกรยางค์ <span class="badge badge-accent">126 ชิ้น</span></h3>
+                    <p class="meta-info" style="color: var(--text-color); font-weight: bold;">(Appendicular Skeleton)</p>
+                    <p><strong>หน้าที่:</strong> เกี่ยวกับการเคลื่อนไหวโดยตรง โดยมีกล้ามเนื้อมาเกาะเกี่ยวเพื่อดึงรั้งให้เกิดมุมการเคลื่อนที่</p>
+                    <p style="margin-top: 10px;"><strong>ตัวอย่างเช่น:</strong> กระดูกแขน, กระดูกขา, สะบัก, ไหปลาร้า และเชิงกราน</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-card">
+            <h2>🔄 2. ประเภทของข้อต่อ (Types of Joints)</h2>
+            <p style="margin-bottom: 20px;"><strong>ข้อต่อ</strong> คือบริเวณที่กระดูกตั้งแต่ 2 ชิ้นขึ้นไปมาเจอกัน ในทางวิทยาศาสตร์กีฬาเราจะเน้นไปที่ <span class="highlight">ข้อต่อที่เคลื่อนไหวได้อิสระ (Synovial Joints)</span> ซึ่งมีน้ำหล่อเลี้ยงข้อต่อและมีบทบาทสำคัญมากในการเล่นกีฬา โดยรูปแบบสำคัญที่พบบ่อย มีดังนี้:</p>
+            
+            <div style="display: flex; flex-direction: column; gap: 15px;">
+                <div class="sub-card" style="border-left: 4px solid var(--accent-color);">
+                    <h3>🔴 ข้อต่อรูปเบ้า (Ball and Socket Joint)</h3>
+                    <p><strong>ลักษณะการทำงาน:</strong> เคลื่อนไหวได้รอบทิศทาง และมีมุมการเคลื่อนไหวที่กว้างที่สุดในร่างกาย</p>
+                    <p><strong>ตำแหน่งที่พบ:</strong> ข้อไหล่ และข้อสะโพก</p>
+                    <p style="margin-top: 5px;">🏃‍♂️ <span class="sport-tag">สำคัญมากในกีฬา:</span> วิ่ง, ขว้างจักร, ว่ายน้ำ</p>
+                </div>
+
+                <div class="sub-card" style="border-left: 4px solid var(--accent-color);">
+                    <h3>🚪 ข้อต่อแบบบานพับ (Hinge Joint)</h3>
+                    <p><strong>ลักษณะการทำงาน:</strong> เคลื่อนไหวได้แค่ 2 ทิศทางหลักเท่านั้น (คือการ เหยียด-งอ) คล้ายบานพับประตู</p>
+                    <p><strong>ตำแหน่งที่พบ:</strong> ข้อศอก และข้อเข่า</p>
+                    <p style="margin-top: 5px;">⚽ <span class="sport-tag">สำคัญมากในกีฬา:</span> การกระโดด, การเตะฟุตบอล</p>
+                </div>
+
+                <div class="sub-card" style="border-left: 4px solid var(--accent-color);">
+                    <h3>📌 ข้อต่อแบบเดือย (Pivot Joint)</h3>
+                    <p><strong>ลักษณะการทำงาน:</strong> เคลื่อนไหวในลักษณะหมุนรอบแกนเดี่ยว</p>
+                    <p><strong>ตำแหน่งที่พบ:</strong> ข้อต่อต้นคอ หรือข้อต่อเรเดียส-อัลนาที่ข้อศอก</p>
+                    <p style="margin-top: 5px;">🏸 <span class="sport-tag">สำคัญมากในกีฬา:</span> การหันมองลูกบอล (คอนก), การพลิกหน้ามือ-หลังมือในกีฬาแบดมินตัน</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-card">
+            <h2>🛡️ 3. ส่วนประกอบที่ช่วยเสริมความมั่นคงของข้อต่อ</h2>
+            <p style="margin-bottom: 20px;">การเคลื่อนไหวที่รุนแรงในเล่นกีฬาจำเป็นต้องมีโครงสร้างเสริมความปลอดภัย เพื่อป้องกันการบาดเจ็บ:</p>
+            
+            <ul>
+                <li>
+                    <span class="highlight">เอ็นยึดกระดูก (Ligament):</span> 
+                    ทำหน้าที่ยึดระหว่าง <mark style="background-color: #ffe4e6; padding: 2px 4px; border-radius: 4px;">กระดูก กับ กระดูก</mark> เพื่อสร้างความเสถียรและความมั่นคงให้กับข้อต่อ ป้องกันไม่ให้ข้อต่อหลุดจากกัน
+                </li>
+                <li>
+                    <span class="highlight">เอ็นยึดกล้ามเนื้อ (Tendon):</span> 
+                    ทำหน้าที่ยึดระหว่าง <mark style="background-color: #f0fdf4; padding: 2px 4px; border-radius: 4px;">กล้ามเนื้อ กับ กระดูก</mark> ปลายเอ็นนี้จะช่วยถ่ายทอดแรงที่เกิดจากการหดตัวของกล้ามเนื้อลงสู่กระดูก ทำให้เกิดการเคลื่อนไหว
+                </li>
+                <li>
+                    <span class="highlight">กระดูกอ่อนผิวข้อ (Articular Cartilage):</span> 
+                    ทำหน้าที่เสมือนโช้คอัพ ช่วยลดแรงกระแทกและลดความเสียดทานระหว่างผิวหน้ากระดูกชิ้นที่มาเจอกันในขณะที่มีการเคลื่อนไหวอย่างรวดเร็วหรือรุนแรง
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>© 2026 รายวิชาวิทยาศาสตร์กีฬา 3 | สื่อการเรียนการสอนออนไลน์สำหรับนักเรียนมัธยมศึกษาตอนปลาย</p>
+        </footer>
+    </div>
+
+</body>
+</html>
